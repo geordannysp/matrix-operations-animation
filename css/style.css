@@ -1,0 +1,117 @@
+body {
+  padding: 1rem;
+  font-family: sans-serif;
+  line-height: 1.4;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5rem;
+}
+
+section {
+  display: grid;
+  gap: 0.5rem;
+}
+
+label {
+  margin-right: 0.75rem;
+}
+
+.matrices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: start;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+  align-items: center;
+}
+
+.matrix table {
+  border-collapse: collapse;
+}
+
+.matrix td {
+  padding: 0.1rem;
+  border: 1px solid transparent;
+}
+
+.matrix input {
+  width: 4rem;
+}
+
+.error {
+  min-height: 1.2em;
+}
+
+#compute {
+  width: 10rem;
+  height: 4rem;
+}
+
+pre {
+  overflow: auto;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  margin: 0;
+}
+
+.code-line.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* C syntax highlighting */
+.kw {
+  color: #b300ff;
+  font-weight: 700;
+}
+
+.num {
+  color: #ff6600;
+}
+
+.mat {
+  color: #0055ff;
+  font-weight: 700;
+}
+
+.var {
+  color: #008800;
+}
+
+.op {
+  color: #cc0000;
+}
+
+/* animation highlight colors */
+.hl-a {
+  background: #33ccff;
+}
+
+.hl-b {
+  background: #ffe100;
+}
+
+.hl-c {
+  background: #4dff4d;
+}
+
+.hl-sum {
+  background: #ff8080;
+}
+
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matrix Operations</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Matrix Operations</h1>
+
+    <section>
+      <h2>Operation</h2>
+      <label><input type="radio" name="op" value="add" checked> addition (A + B)</label>
+      <label><input type="radio" name="op" value="sub"> subtraction (A - B)</label>
+      <label><input type="radio" name="op" value="scalar"> multiplication by constant (k * A)</label>
+      <label><input type="radio" name="op" value="mul"> multiplication by another matrix (A * B)</label>
+      <div id="scalar-wrap" hidden>
+        <label>k <input id="scalar" type="number" value="2" step="any"></label>
+      </div>
+      <p id="rule" class="rule"></p>
+    </section>
+
+    <section class="matrices">
+      <div>
+        <h2>Matrix A (<span id="a-dim"></span>)</h2>
+        <div class="controls">
+          <button id="a-add-row" type="button">+ row</button>
+          <button id="a-rem-row" type="button">- row</button>
+          <button id="a-add-col" type="button">+ col</button>
+          <button id="a-rem-col" type="button">- col</button>
+        </div>
+        <div id="matrix-a" class="matrix"></div>
+      </div>
+      <div id="b-wrap">
+        <h2>Matrix B (<span id="b-dim"></span>)</h2>
+        <div class="controls">
+          <button id="b-add-row" type="button">+ row</button>
+          <button id="b-rem-row" type="button">- row</button>
+          <button id="b-add-col" type="button">+ col</button>
+          <button id="b-rem-col" type="button">- col</button>
+        </div>
+        <div id="matrix-b" class="matrix"></div>
+      </div>
+    </section>
+
+    <section>
+      <button id="compute" type="button">Compute</button>
+      <p id="error" class="error" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Result C</h2>
+      <div id="matrix-c" class="matrix"></div>
+    </section>
+
+    <section>
+      <h2>C code example</h2>
+      <div class="controls">
+        <button id="animate" type="button">Animate code</button>
+        <button id="stop" type="button">Stop</button>
+        <label>Speed <input id="speed" type="range" min="1" max="10" value="5"></label>
+      </div>
+      <pre><code id="code"></code></pre>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
